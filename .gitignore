@@ -1,0 +1,16 @@
+*.py[co]
+*.sw[op]
+
+# Packages
+*.egg-info
+build
+MANIFEST
+dist
+django_tests
+
+# Unit test / coverage reports
+.coverage
+.nox
+
+# JetBrains
+.idea
